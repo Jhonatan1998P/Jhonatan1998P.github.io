@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-05",
+  "servers": [
+    {
+      "id": "americas-primary",
+      "name": "América Principal",
+      "region": "us-east",
+      "http_url": "https://strikeforce-necrosis.onrender.com",
+      "ws_url": "wss://strikeforce-necrosis.onrender.com/ws"
+    }
+  ]
+}
